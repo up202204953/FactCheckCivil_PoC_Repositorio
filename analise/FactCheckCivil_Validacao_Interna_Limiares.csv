@@ -1,0 +1,76 @@
+﻿fold,modelo,classe,nivel,n,corretas
+1,Gemma 3 4B,CONTRADITA,insuficiente,5,4
+1,Gemma 3 4B,NAO_CONCLUIVEL,reduzida,34,18
+1,Gemma 3 4B,SUPORTADA,reduzida,10,7
+1,Llama 3.1 8B,CONTRADITA,reduzida,6,4
+1,Llama 3.1 8B,NAO_CONCLUIVEL,reduzida,30,15
+1,Llama 3.1 8B,SUPORTADA,reduzida,13,6
+1,Mistral 7B,CONTRADITA,insuficiente,3,0
+1,Mistral 7B,NAO_CONCLUIVEL,reduzida,32,14
+1,Mistral 7B,SUPORTADA,reduzida,14,6
+1,OpenDecider-small,CONTRADITA,moderada,18,17
+1,OpenDecider-small,NAO_CONCLUIVEL,moderada,21,19
+1,OpenDecider-small,SUPORTADA,moderada,10,9
+1,Qwen3-4B,CONTRADITA,moderada,22,20
+1,Qwen3-4B,NAO_CONCLUIVEL,elevada,17,17
+1,Qwen3-4B,SUPORTADA,moderada,10,9
+2,Gemma 3 4B,CONTRADITA,insuficiente,2,2
+2,Gemma 3 4B,NAO_CONCLUIVEL,reduzida,24,12
+2,Gemma 3 4B,SUPORTADA,reduzida,24,20
+2,Llama 3.1 8B,CONTRADITA,reduzida,10,6
+2,Llama 3.1 8B,NAO_CONCLUIVEL,reduzida,22,13
+2,Llama 3.1 8B,SUPORTADA,reduzida,18,15
+2,Mistral 7B,CONTRADITA,insuficiente,2,1
+2,Mistral 7B,NAO_CONCLUIVEL,reduzida,21,12
+2,Mistral 7B,SUPORTADA,reduzida,27,18
+2,OpenDecider-small,CONTRADITA,moderada,13,12
+2,OpenDecider-small,NAO_CONCLUIVEL,moderada,16,14
+2,OpenDecider-small,SUPORTADA,moderada,21,19
+2,Qwen3-4B,CONTRADITA,moderada,15,12
+2,Qwen3-4B,NAO_CONCLUIVEL,elevada,12,11
+2,Qwen3-4B,SUPORTADA,moderada,23,19
+3,Gemma 3 4B,CONTRADITA,insuficiente,5,4
+3,Gemma 3 4B,NAO_CONCLUIVEL,reduzida,28,14
+3,Gemma 3 4B,SUPORTADA,reduzida,11,8
+3,Llama 3.1 8B,CONTRADITA,reduzida,7,5
+3,Llama 3.1 8B,NAO_CONCLUIVEL,reduzida,27,14
+3,Llama 3.1 8B,SUPORTADA,reduzida,10,8
+3,Mistral 7B,CONTRADITA,insuficiente,1,1
+3,Mistral 7B,NAO_CONCLUIVEL,reduzida,31,14
+3,Mistral 7B,SUPORTADA,reduzida,12,7
+3,OpenDecider-small,CONTRADITA,moderada,17,17
+3,OpenDecider-small,NAO_CONCLUIVEL,moderada,17,16
+3,OpenDecider-small,SUPORTADA,moderada,10,10
+3,Qwen3-4B,CONTRADITA,reduzida,18,18
+3,Qwen3-4B,NAO_CONCLUIVEL,elevada,15,15
+3,Qwen3-4B,SUPORTADA,moderada,11,10
+4,Gemma 3 4B,CONTRADITA,insuficiente,6,5
+4,Gemma 3 4B,NAO_CONCLUIVEL,reduzida,27,16
+4,Gemma 3 4B,SUPORTADA,reduzida,15,12
+4,Llama 3.1 8B,CONTRADITA,reduzida,12,9
+4,Llama 3.1 8B,NAO_CONCLUIVEL,reduzida,23,16
+4,Llama 3.1 8B,SUPORTADA,reduzida,13,10
+4,Mistral 7B,CONTRADITA,insuficiente,2,1
+4,Mistral 7B,NAO_CONCLUIVEL,reduzida,27,15
+4,Mistral 7B,SUPORTADA,reduzida,19,12
+4,OpenDecider-small,CONTRADITA,moderada,14,14
+4,OpenDecider-small,NAO_CONCLUIVEL,moderada,17,17
+4,OpenDecider-small,SUPORTADA,moderada,17,15
+4,Qwen3-4B,CONTRADITA,moderada,18,15
+4,Qwen3-4B,NAO_CONCLUIVEL,elevada,15,15
+4,Qwen3-4B,SUPORTADA,reduzida,15,14
+5,Gemma 3 4B,CONTRADITA,insuficiente,1,0
+5,Gemma 3 4B,NAO_CONCLUIVEL,reduzida,27,12
+5,Gemma 3 4B,SUPORTADA,reduzida,21,16
+5,Llama 3.1 8B,CONTRADITA,reduzida,13,8
+5,Llama 3.1 8B,NAO_CONCLUIVEL,reduzida,22,12
+5,Llama 3.1 8B,SUPORTADA,reduzida,14,10
+5,Mistral 7B,CONTRADITA,insuficiente,2,0
+5,Mistral 7B,NAO_CONCLUIVEL,reduzida,28,10
+5,Mistral 7B,SUPORTADA,reduzida,19,11
+5,OpenDecider-small,CONTRADITA,moderada,12,9
+5,OpenDecider-small,NAO_CONCLUIVEL,moderada,17,15
+5,OpenDecider-small,SUPORTADA,moderada,20,16
+5,Qwen3-4B,CONTRADITA,moderada,15,12
+5,Qwen3-4B,NAO_CONCLUIVEL,elevada,14,14
+5,Qwen3-4B,SUPORTADA,moderada,20,16

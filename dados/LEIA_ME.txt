@@ -1,0 +1,5 @@
+O arquivo avaliacao_anonimizada_1200.csv inclui somente IDs artificiais, classe humana, classe predita, modelo e versao do protocolo. Nomes, CPFs, matriculas e o texto das certidoes nao foram publicados.
+
+O arquivo exemplo_ficticio.pdf foi criado para demonstracao, com caracteres totalmente inventados, sem dados de pessoa real e sem valor juridico. Os PDFs originais sinteticos que fundamentaram a experiencia NAO integram este pacote publico.
+
+A tabela anonimizada permite verificar matrizes de confusao, accuracy e macro-F1. Para repetir integralmente as chamadas aos modelos sobre os 240 casos, e necessario acesso autorizado ao corpus original e aos pesos/versoes usados.

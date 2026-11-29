@@ -1,0 +1,4 @@
+# Dependencias opcionais para repetir a analise integral a partir dos arquivos originais.
+pandas>=2
+numpy>=2
+openpyxl>=3

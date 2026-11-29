@@ -1,0 +1,6 @@
+# Dependencias da interface (Python >=3.10; usado Python 3.13 no prototipo).
+pymupdf==1.26.7
+streamlit>=1.40,<2
+openai>=1
+# Cliente Python de decisao estruturada usado com LM Studio.
+opendecider>=0.2.1,<1

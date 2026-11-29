@@ -1,0 +1,16 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+*.log
+.streamlit/secrets.toml
+.ipynb_checkpoints/
+*.gguf
+modelos/
+certidoes_originais/
+dados_restritos/
+resultados_brutos_identificaveis/
+.DS_Store
+Thumbs.db

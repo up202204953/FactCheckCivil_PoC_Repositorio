@@ -1,0 +1,197 @@
+{
+  "OpenDecider-small": {
+    "n": 240,
+    "corretas": 219,
+    "accuracy": 0.9125,
+    "id_api": "opendecider-small",
+    "versao_prompt": "factcheck-v1.0",
+    "classes": {
+      "SUPORTADA": {
+        "corretas": 69,
+        "n": 78,
+        "documentos": 65,
+        "wilson_lo": 0.7950298680151837,
+        "wilson_hi": 0.9380948937446667,
+        "bootstrap_lo": 0.8108108108108109,
+        "bootstrap_hi": 0.9493670886075949,
+        "limite_decisao": 0.7950298680151837
+      },
+      "CONTRADITA": {
+        "corretas": 69,
+        "n": 74,
+        "documentos": 69,
+        "wilson_lo": 0.8513880607414608,
+        "wilson_hi": 0.9707959138346378,
+        "bootstrap_lo": 0.873015873015873,
+        "bootstrap_hi": 0.9852941176470589,
+        "limite_decisao": 0.8513880607414608
+      },
+      "NAO_CONCLUIVEL": {
+        "corretas": 81,
+        "n": 88,
+        "documentos": 88,
+        "wilson_lo": 0.8448011874267765,
+        "wilson_hi": 0.960935142877746,
+        "bootstrap_lo": 0.8591549295774648,
+        "bootstrap_hi": 0.974025974025974,
+        "limite_decisao": 0.8448011874267765
+      }
+    }
+  },
+  "Qwen3-4B": {
+    "n": 240,
+    "corretas": 217,
+    "accuracy": 0.9041666666666667,
+    "id_api": "qwen/qwen3-4b-2507",
+    "versao_prompt": "factcheck-v1.0",
+    "classes": {
+      "SUPORTADA": {
+        "corretas": 68,
+        "n": 79,
+        "documentos": 64,
+        "wilson_lo": 0.7676266841134808,
+        "wilson_hi": 0.9204345935539421,
+        "bootstrap_lo": 0.7840909090909091,
+        "bootstrap_hi": 0.9300058139534879,
+        "limite_decisao": 0.7676266841134808
+      },
+      "CONTRADITA": {
+        "corretas": 77,
+        "n": 88,
+        "documentos": 81,
+        "wilson_lo": 0.7898824415232533,
+        "wilson_hi": 0.9287472584780776,
+        "bootstrap_lo": 0.797752808988764,
+        "bootstrap_hi": 0.9438202247191011,
+        "limite_decisao": 0.7898824415232533
+      },
+      "NAO_CONCLUIVEL": {
+        "corretas": 72,
+        "n": 73,
+        "documentos": 73,
+        "wilson_lo": 0.9264026272903616,
+        "wilson_hi": 0.997577748533516,
+        "bootstrap_lo": 0.9538461538461539,
+        "bootstrap_hi": 1.0,
+        "limite_decisao": 0.9264026272903616
+      }
+    }
+  },
+  "Gemma 3 4B": {
+    "n": 240,
+    "corretas": 150,
+    "accuracy": 0.625,
+    "id_api": "gemma-3-4b-it",
+    "versao_prompt": "factcheck-v1.0",
+    "classes": {
+      "SUPORTADA": {
+        "corretas": 63,
+        "n": 81,
+        "documentos": 68,
+        "wilson_lo": 0.6758471376953772,
+        "wilson_hi": 0.8545539259532811,
+        "bootstrap_lo": 0.6893203883495146,
+        "bootstrap_hi": 0.8620689655172413,
+        "limite_decisao": 0.6758471376953772
+      },
+      "CONTRADITA": {
+        "corretas": 15,
+        "n": 19,
+        "documentos": 19,
+        "wilson_lo": 0.5666572155618583,
+        "wilson_hi": 0.9149232336708375,
+        "bootstrap_lo": 0.5882352941176471,
+        "bootstrap_hi": 0.9523809523809523,
+        "limite_decisao": 0.5666572155618583
+      },
+      "NAO_CONCLUIVEL": {
+        "corretas": 72,
+        "n": 140,
+        "documentos": 136,
+        "wilson_lo": 0.43222650494005116,
+        "wilson_hi": 0.5955818893351084,
+        "bootstrap_lo": 0.4315068493150685,
+        "bootstrap_hi": 0.5969021173203746,
+        "limite_decisao": 0.4315068493150685
+      }
+    }
+  },
+  "Mistral 7B": {
+    "n": 240,
+    "corretas": 122,
+    "accuracy": 0.5083333333333333,
+    "id_api": "mistral-7b-instruct-v0.3",
+    "versao_prompt": "factcheck-v1.0",
+    "classes": {
+      "SUPORTADA": {
+        "corretas": 54,
+        "n": 91,
+        "documentos": 78,
+        "wilson_lo": 0.49069436047008386,
+        "wilson_hi": 0.6885521442904551,
+        "bootstrap_lo": 0.4946236559139785,
+        "bootstrap_hi": 0.6881720430107527,
+        "limite_decisao": 0.49069436047008386
+      },
+      "CONTRADITA": {
+        "corretas": 3,
+        "n": 10,
+        "documentos": 10,
+        "wilson_lo": 0.10779126740630099,
+        "wilson_hi": 0.6032218525388546,
+        "bootstrap_lo": 0.0,
+        "bootstrap_hi": 0.625,
+        "limite_decisao": 0.0
+      },
+      "NAO_CONCLUIVEL": {
+        "corretas": 65,
+        "n": 139,
+        "documentos": 132,
+        "wilson_lo": 0.38666828920082597,
+        "wilson_hi": 0.5503247933796486,
+        "bootstrap_lo": 0.38461538461538464,
+        "bootstrap_hi": 0.5524475524475524,
+        "limite_decisao": 0.38461538461538464
+      }
+    }
+  },
+  "Llama 3.1 8B": {
+    "n": 240,
+    "corretas": 151,
+    "accuracy": 0.6291666666666667,
+    "id_api": "meta-llama-3.1-8b-instruct",
+    "versao_prompt": "factcheck-v1.1-jsonschema",
+    "classes": {
+      "SUPORTADA": {
+        "corretas": 49,
+        "n": 68,
+        "documentos": 61,
+        "wilson_lo": 0.604365654302676,
+        "wilson_hi": 0.8132205207619988,
+        "bootstrap_lo": 0.6181818181818182,
+        "bootstrap_hi": 0.8194444444444444,
+        "limite_decisao": 0.604365654302676
+      },
+      "CONTRADITA": {
+        "corretas": 32,
+        "n": 48,
+        "documentos": 42,
+        "wilson_lo": 0.5254010970594798,
+        "wilson_hi": 0.7832321930518142,
+        "bootstrap_lo": 0.5283018867924528,
+        "bootstrap_hi": 0.8,
+        "limite_decisao": 0.5254010970594798
+      },
+      "NAO_CONCLUIVEL": {
+        "corretas": 70,
+        "n": 124,
+        "documentos": 121,
+        "wilson_lo": 0.47660751506366933,
+        "wilson_hi": 0.6485475023117273,
+        "bootstrap_lo": 0.4772727272727273,
+        "bootstrap_hi": 0.652542372881356,
+        "limite_decisao": 0.47660751506366933
+      }
+    }
+  }
+}
